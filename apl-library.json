@@ -1,0 +1,20 @@
+{
+  "name": "thalovant",
+  "package": "thalovant",
+  "version": "1.0.0",
+  "title": "مكتبة thalovant للغة APL",
+  "description": "مكتبة thalovant للغة APL. كلمات عربية للغة APL تلف حزمة thalovant.",
+  "entry": "thalovant_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "thalovant"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "thalovant"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-thalovant"
+}
